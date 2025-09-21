@@ -1,0 +1,19 @@
+# Python envs
+.venv/
+venv/
+.env
+
+# Streamlit secrets (do NOT commit secrets)
+.streamlit/secrets.toml
+
+# Bytecode / caches
+__pycache__/
+*.pyc
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
